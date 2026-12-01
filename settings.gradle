@@ -1,0 +1,2 @@
+rootProject.name = 'clinica-gateway'
+include 'eureka-server'
